@@ -3,6 +3,12 @@
 Welcome to the ARKit-Metal-glTF-example wiki!
 
 
+## Versions
+
+- [ARKit2](https://www.apple.com/newsroom/2018/06/apple-unveils-arkit-2/)(need iOS 12, macOS Mojave)
+- [glTF 2.0](https://github.com/KhronosGroup/glTF/blob/master/README.md)
+
+
 ## Reference
 
 ### Docs
