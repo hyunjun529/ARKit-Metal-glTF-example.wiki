@@ -10,7 +10,7 @@ project of ARKit + Metal + glTF example.
 
 ### Build
 
-this project start form
+this project start from Cross-Platform Project with Metal.
 
 
 ### Overview
