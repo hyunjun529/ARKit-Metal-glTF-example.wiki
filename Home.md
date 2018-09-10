@@ -8,6 +8,35 @@ Welcome to the ARKit-Metal-glTF-example wiki!
 project of ARKit + Metal + glTF example.
 
 
+### Build
+
+this project start form
+
+
+### Overview
+
+#### AMglTF Shared
+
+- Components(World, Camera, Physics...)
+- Metal Shader
+- glTF modules
+- resources
+
+
+#### AMglTF iOS
+
+- it has two modes.
+    - virtual stage.
+    - ARKit stage.
+
+
+#### AMglTF macOS
+
+- it has two modes.
+    - virtual stage(for playing).
+    - dev/debug stage(for development).
+
+
 ## Versions
 
 - [ARKit2](https://www.apple.com/newsroom/2018/06/apple-unveils-arkit-2/)(need iOS 12, macOS Mojave)
