@@ -19,7 +19,9 @@ this project start from Cross-Platform Project with Metal.
 
 - Components(World, Camera, Physics...)
 - Metal Shader
-- glTF modules
+- model(obj, dae, glTF, mmd) modules
+- Animations
+- Scene, World
 - resources
 
 
